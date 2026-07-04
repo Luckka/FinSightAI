@@ -1,0 +1,181 @@
+{
+    "generatedAt":  "2026-07-04 15:47:59Z",
+    "containers":  [
+                       {
+                           "Command":  "\"dotnet FinancialKno…\"",
+                           "CreatedAt":  "2026-07-04 15:46:45 -0300 -03",
+                           "ExitCode":  0,
+                           "Health":  "",
+                           "ID":  "1d281f9affec",
+                           "Image":  "files-mentioned-by-the-user-you-api",
+                           "Labels":  "com.docker.compose.config-hash=deb3d96600831ef1cf67dff8dd234add0c1e96cd642eab1299273576743b4195,com.docker.compose.container-number=1,com.docker.compose.depends_on=postgres:service_healthy:false,redis:service_started:false,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/8080/tcp=:8080,com.docker.compose.image=sha256:03d305f279faf65ca588049d586b07f7c8fefdfb82d3849bad08b47cc16410d8,com.docker.compose.project=files-mentioned-by-the-user-you,com.docker.compose.project.config_files=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you\\docker-compose.yml,com.docker.compose.service=api,com.docker.compose.version=5.1.4",
+                           "LocalVolumes":  "1",
+                           "Mounts":  "files-mentione…",
+                           "Name":  "financial-knowledge-api",
+                           "Names":  "financial-knowledge-api",
+                           "Networks":  "files-mentioned-by-the-user-you_default",
+                           "Ports":  "0.0.0.0:8080-\u003e8080/tcp, [::]:8080-\u003e8080/tcp",
+                           "Project":  "files-mentioned-by-the-user-you",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "0.0.0.0",
+                                                  "TargetPort":  8080,
+                                                  "PublishedPort":  8080,
+                                                  "Protocol":  "tcp"
+                                              },
+                                              {
+                                                  "URL":  "::",
+                                                  "TargetPort":  8080,
+                                                  "PublishedPort":  8080,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "About a minute ago",
+                           "Service":  "api",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up About a minute"
+                       },
+                       {
+                           "Command":  "\"docker-entrypoint.s…\"",
+                           "CreatedAt":  "2026-07-04 15:46:45 -0300 -03",
+                           "ExitCode":  0,
+                           "Health":  "healthy",
+                           "ID":  "287554acc8ac",
+                           "Image":  "pgvector/pgvector:pg16",
+                           "Labels":  "com.docker.compose.container-number=1,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/docker-entrypoint-initdb.d/init.sql,desktop.docker.io/ports.scheme=v2,com.docker.compose.project.working_dir=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you,desktop.docker.io/binds/1/Source=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you\\docker\\postgres\\init.sql,com.docker.compose.image=sha256:ad2e18408bf447f62092a8a5259e7df10505c5a0360bd1a1853ac8b8b0763da2,com.docker.compose.oneoff=False,com.docker.compose.service=postgres,com.docker.compose.version=5.1.4,desktop.docker.io/ports/5432/tcp=:5432,com.docker.compose.config-hash=6ce3e51f16e9b6ccd4078f999aee155ee84ca26485393a6f23f67f9ef141e9c1,com.docker.compose.depends_on=,com.docker.compose.project=files-mentioned-by-the-user-you,com.docker.compose.project.config_files=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you\\docker-compose.yml",
+                           "LocalVolumes":  "1",
+                           "Mounts":  "/run/desktop/m…,files-mentione…",
+                           "Name":  "financial-knowledge-postgres",
+                           "Names":  "financial-knowledge-postgres",
+                           "Networks":  "files-mentioned-by-the-user-you_default",
+                           "Ports":  "0.0.0.0:5432-\u003e5432/tcp, [::]:5432-\u003e5432/tcp",
+                           "Project":  "files-mentioned-by-the-user-you",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "0.0.0.0",
+                                                  "TargetPort":  5432,
+                                                  "PublishedPort":  5432,
+                                                  "Protocol":  "tcp"
+                                              },
+                                              {
+                                                  "URL":  "::",
+                                                  "TargetPort":  5432,
+                                                  "PublishedPort":  5432,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "About a minute ago",
+                           "Service":  "postgres",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up About a minute (healthy)"
+                       },
+                       {
+                           "Command":  "\"docker-entrypoint.s…\"",
+                           "CreatedAt":  "2026-07-04 15:46:45 -0300 -03",
+                           "ExitCode":  0,
+                           "Health":  "",
+                           "ID":  "056dc3712fc3",
+                           "Image":  "redis:7-alpine",
+                           "Labels":  "com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.project=files-mentioned-by-the-user-you,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/6379/tcp=:6379,com.docker.compose.config-hash=23b50ce6af58773689ea86b8a222058b97ff4b29b7734ceeec6535a2b6c1566d,com.docker.compose.image=sha256:6ab0b6e7381779332f97b8ca76193e45b0756f38d4c0dcda72dbb3c32061ab99,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you\\docker-compose.yml,com.docker.compose.project.working_dir=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you,com.docker.compose.service=redis,com.docker.compose.version=5.1.4",
+                           "LocalVolumes":  "1",
+                           "Mounts":  "026ebade09586d…",
+                           "Name":  "financial-knowledge-redis",
+                           "Names":  "financial-knowledge-redis",
+                           "Networks":  "files-mentioned-by-the-user-you_default",
+                           "Ports":  "0.0.0.0:6379-\u003e6379/tcp, [::]:6379-\u003e6379/tcp",
+                           "Project":  "files-mentioned-by-the-user-you",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "0.0.0.0",
+                                                  "TargetPort":  6379,
+                                                  "PublishedPort":  6379,
+                                                  "Protocol":  "tcp"
+                                              },
+                                              {
+                                                  "URL":  "::",
+                                                  "TargetPort":  6379,
+                                                  "PublishedPort":  6379,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "About a minute ago",
+                           "Service":  "redis",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up About a minute"
+                       },
+                       {
+                           "Command":  "\"dotnet FinancialKno…\"",
+                           "CreatedAt":  "2026-07-04 15:46:45 -0300 -03",
+                           "ExitCode":  0,
+                           "Health":  "",
+                           "ID":  "20660bf5b55b",
+                           "Image":  "files-mentioned-by-the-user-you-worker",
+                           "Labels":  "desktop.docker.io/ports.scheme=v2,com.docker.compose.image=sha256:3a513727285c73d1c5000ee078cee834d2280cb289dede0d6ee6cc75f4c76e17,com.docker.compose.project=files-mentioned-by-the-user-you,com.docker.compose.version=5.1.4,com.docker.compose.config-hash=866903cc74b47aa5e03a9b9759f94a784cb61fa34e9da582101bdadee4e18d8f,com.docker.compose.container-number=1,com.docker.compose.depends_on=redis:service_started:false,api:service_started:false,postgres:service_healthy:false,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you\\docker-compose.yml,com.docker.compose.project.working_dir=C:\\Users\\Lucka\\Documents\\Codex\\2026-07-04\\files-mentioned-by-the-user-you,com.docker.compose.service=worker",
+                           "LocalVolumes":  "1",
+                           "Mounts":  "files-mentione…",
+                           "Name":  "financial-knowledge-worker",
+                           "Names":  "financial-knowledge-worker",
+                           "Networks":  "files-mentioned-by-the-user-you_default",
+                           "Ports":  "",
+                           "Project":  "files-mentioned-by-the-user-you",
+                           "Publishers":  [
+
+                                          ],
+                           "RunningFor":  "About a minute ago",
+                           "Service":  "worker",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up About a minute"
+                       }
+                   ],
+    "document":  {
+                     "documentId":  "b7700e2d-cbec-4ec4-b335-8947a7598292",
+                     "fileName":  "financial-report-demo.txt",
+                     "contentType":  "text/plain",
+                     "sizeInBytes":  789,
+                     "storagePath":  "documents/95a7b117084f4f1cad53320abef708eb/financial-report-demo.txt",
+                     "status":  3,
+                     "uploadedAtUtc":  "2026-07-04T18:47:10.029909+00:00",
+                     "processingStartedAtUtc":  "2026-07-04T18:47:11.793284+00:00",
+                     "indexedAtUtc":  "2026-07-04T18:47:11.863879+00:00",
+                     "failedAtUtc":  null,
+                     "failureReason":  null,
+                     "chunks":  [
+                                    {
+                                        "chunkId":  "d4edb78c-4012-48eb-be60-8824c17d1440",
+                                        "chunkIndex":  0,
+                                        "sourcePage":  null,
+                                        "tokenCount":  105,
+                                        "createdAtUtc":  "2026-07-04T18:47:11.863349+00:00"
+                                    }
+                                ]
+                 },
+    "chat":  {
+                 "conversationId":  "047c739e-21e8-408b-96de-abefa99eb1b6",
+                 "answer":  "Retrieved facts:\n[1] financial-report-demo.txt : Q4 Financial Report Demo Revenue increased by 14 percent year over year due to stronger subscription renewals and improved enterprise customer retention. Operating expenses increased by 8 percent, primarily because of higher cloud infrastructure usage and additional compliance investments. The company identified liquidity risk related to delayed receivables from two large customers. Management expects the risk to be manageable if collections improve in the next quarter. Debt covenant compliance remains within required thresholds. However, management will continue monitoring interest rate exposure and refinancing conditions. The company does not provide investment advice in this report. All forward-looking statements are subject to market, operational, and compliance risks.\n\nAI interpretation:\nBased on the retrieved document context, the answer should be treated as source-grounded analysis rather than financial advice. Review the cited source excerpts before making any decision.",
+                 "sources":  [
+                                 {
+                                     "documentId":  "b7700e2d-cbec-4ec4-b335-8947a7598292",
+                                     "chunkId":  "d4edb78c-4012-48eb-be60-8824c17d1440",
+                                     "fileName":  "financial-report-demo.txt",
+                                     "sourcePage":  null,
+                                     "score":  0.5714285714285714,
+                                     "excerpt":  "Q4 Financial Report Demo Revenue increased by 14 percent year over year due to stronger subscription renewals and improved enterprise customer retention. Operating expenses increased by 8 percent, primarily because of higher cloud infrastructure usage and additional compliance investments. The company identified liquidity risk related to delayed receivables from two large customers. Management exp"
+                                 }
+                             ],
+                 "warnings":  [
+
+                              ],
+                 "risks":  [
+                               "Potential risk signal found in financial-report-demo.txt.",
+                               "Potential debt signal found in financial-report-demo.txt.",
+                               "Potential compliance signal found in financial-report-demo.txt.",
+                               "Potential covenant signal found in financial-report-demo.txt.",
+                               "Potential exposure signal found in financial-report-demo.txt."
+                           ],
+                 "isGrounded":  true
+             }
+}

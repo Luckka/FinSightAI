@@ -1,0 +1,6 @@
+namespace FinancialKnowledge.Application.Common.Abstractions;
+
+public interface IClock
+{
+    DateTimeOffset UtcNow { get; }
+}

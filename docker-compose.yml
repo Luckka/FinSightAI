@@ -1,0 +1,67 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: financial-knowledge-postgres
+    environment:
+      POSTGRES_DB: financial_knowledge
+      POSTGRES_USER: financial_user
+      POSTGRES_PASSWORD: financial_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U financial_user -d financial_knowledge"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: financial-knowledge-redis
+    ports:
+      - "6379:6379"
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: financial-knowledge-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      Database__ConnectionString: Host=postgres;Port=5432;Database=financial_knowledge;Username=financial_user;Password=financial_password
+      LocalStorage__RootPath: /data/storage
+      LocalQueue__RootPath: /data/queue
+    ports:
+      - "8080:8080"
+    volumes:
+      - app-data:/data
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    container_name: financial-knowledge-worker
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      api:
+        condition: service_started
+    environment:
+      Database__ConnectionString: Host=postgres;Port=5432;Database=financial_knowledge;Username=financial_user;Password=financial_password
+      LocalStorage__RootPath: /data/storage
+      LocalQueue__RootPath: /data/queue
+    volumes:
+      - app-data:/data
+
+volumes:
+  postgres-data:
+  app-data:

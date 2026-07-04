@@ -1,0 +1,22 @@
+{
+    "documentId":  "b7700e2d-cbec-4ec4-b335-8947a7598292",
+    "fileName":  "financial-report-demo.txt",
+    "contentType":  "text/plain",
+    "sizeInBytes":  789,
+    "storagePath":  "documents/95a7b117084f4f1cad53320abef708eb/financial-report-demo.txt",
+    "status":  3,
+    "uploadedAtUtc":  "2026-07-04T18:47:10.029909+00:00",
+    "processingStartedAtUtc":  "2026-07-04T18:47:11.793284+00:00",
+    "indexedAtUtc":  "2026-07-04T18:47:11.863879+00:00",
+    "failedAtUtc":  null,
+    "failureReason":  null,
+    "chunks":  [
+                   {
+                       "chunkId":  "d4edb78c-4012-48eb-be60-8824c17d1440",
+                       "chunkIndex":  0,
+                       "sourcePage":  null,
+                       "tokenCount":  105,
+                       "createdAtUtc":  "2026-07-04T18:47:11.863349+00:00"
+                   }
+               ]
+}
